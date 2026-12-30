@@ -11,6 +11,18 @@ Plugin propio de WordPress para el aviso y la gestión de consentimiento de cook
 
 ---
 
+## Cómo se ve
+
+| Aviso en caja | Preferencias por categoría |
+|:---:|:---:|
+| ![Aviso de cookies en una caja abajo a la derecha](capturas/aviso.jpg) | ![Panel con las categorías Necesarias, Analítica y Marketing](capturas/preferencias.jpg) |
+| **Barra inferior, en inglés** | **Ajustes en WordPress** |
+| ![Aviso de cookies en una barra inferior, en inglés](capturas/barra.jpg) | ![Pantalla de ajustes del plugin](capturas/ajustes.jpg) |
+
+*Capturas en un sitio de ejemplo.*
+
+---
+
 ## Instalación (una vez por sitio)
 
 1. *Plugins → Añadir nuevo → Subir plugin* → zip del plugin (la carpeta dentro del zip debe llamarse `fisa-cookies`).
@@ -89,6 +101,7 @@ assets/icon/                  Ícono del plugin (SVG y PNG 128/256)
 assets/vendor/cookieconsent/  CookieConsent v3.x (MIT). Sus medidas en rem se pasaron a px (×16)
                               para que no dependan del font-size del <html> de cada theme;
                               repetir esa conversión si se actualiza la librería.
+capturas/                     Imágenes de este README (no van en el zip de actualización)
 ```
 
 ## Historial de versiones
